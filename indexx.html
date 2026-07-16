@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+       <h1>📝 Daily Task Manager</h1>
+       <p>Stay organized and productive every day.</p>
+       <p id="today-date"></p>
+       <div class="stats">
+        <div>
+           <h2 id="total">0</h2>
+           <span>Total</span>
+        </div>
+
+        <div>
+           <h2 id="completed">0</h2>
+           <span>Completed</span>
+        </div>
+
+        <div>
+           <h2 id="pending">0</h2>
+           <span>Pending</span>
+        </div>
+        </div>
+
+        <div class="progress">
+        <div id="progress-fill"></div>
+        </div>
+
+    <div class="input-area">
+
+    <div class="input-row">
+        <input
+            type="text"
+            id="todo-input"
+            placeholder="What would you like to do today?">
+
+        <select id="priority">
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+    </div>
+
+    <button id="add-btn">➕ Add Task</button>
+
+    </div>
+
+    <ul id="todo-list"></ul>
+
+    </div>
+     
+     <script src="script.js"></script>
+</body>
+</html>
